@@ -108,8 +108,8 @@
     "returns_since_launch": 20.22
   },
   "category_returns": {
-    "category_avg_1y": 3.75,
-    "category_avg_3y": 14.56,
+    "category_avg_1y": 3.76,
+    "category_avg_3y": 14.57,
     "category_avg_5y": 15.67
   },
   "fund_manager_details": [
@@ -176,7 +176,7 @@
   "_metadata": {
     "scheme_id": "motilal-oswal-midcap",
     "source_url": "https://groww.in/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth",
-    "scrape_timestamp": "2026-11-29T07:54:32.135569Z",
+    "scrape_timestamp": "2026-11-30T08:56:35.017984Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
