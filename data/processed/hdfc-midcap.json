@@ -112,9 +112,9 @@
     "returns_since_launch": 19.3
   },
   "category_returns": {
-    "category_avg_1y": 3.76,
-    "category_avg_3y": 14.57,
-    "category_avg_5y": 15.67
+    "category_avg_1y": 5.7,
+    "category_avg_3y": 13.31,
+    "category_avg_5y": 15.47
   },
   "fund_manager_details": [
     {
@@ -145,7 +145,7 @@
   "_metadata": {
     "scheme_id": "hdfc-midcap",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "scrape_timestamp": "2026-12-05T08:20:31.292179Z",
+    "scrape_timestamp": "2026-12-06T08:03:15.805601Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
