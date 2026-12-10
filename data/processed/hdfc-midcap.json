@@ -11,9 +11,9 @@
   "isin": "INF179K01XQ0",
   "scheme_code": "118989",
   "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.",
-  "nav": 234.401,
-  "nav_date": "08-Dec-2026",
-  "aum": 100687.07,
+  "nav": 234.93,
+  "nav_date": "09-Dec-2026",
+  "aum": 109847.79,
   "expense_ratio": "0.73",
   "exit_load": "Exit load of 1% if redeemed within 1 year.",
   "min_sip_investment": 100,
@@ -29,85 +29,85 @@
   "holdings_top10": [
     {
       "company_name": "Repo",
-      "allocation_percent": 7.02,
+      "allocation_percent": 6.04,
       "sector": "Unspecified"
     },
     {
       "company_name": "The Federal Bank Ltd",
-      "allocation_percent": 4.31,
+      "allocation_percent": 4.39,
       "sector": "Financial"
-    },
-    {
-      "company_name": "Ipca Laboratories Ltd",
-      "allocation_percent": 3.47,
-      "sector": "Healthcare"
     },
     {
       "company_name": "AU Small Finance Bank Ltd",
-      "allocation_percent": 3.47,
+      "allocation_percent": 3.76,
       "sector": "Financial"
-    },
-    {
-      "company_name": "Indian Bank",
-      "allocation_percent": 3.17,
-      "sector": "Financial"
-    },
-    {
-      "company_name": "Coforge Ltd",
-      "allocation_percent": 3.17,
-      "sector": "Technology"
     },
     {
       "company_name": "Max Financial Services Ltd",
-      "allocation_percent": 3.11,
+      "allocation_percent": 3.4,
       "sector": "Financial"
     },
     {
       "company_name": "Glenmark Pharmaceuticals Ltd",
-      "allocation_percent": 3.06,
+      "allocation_percent": 3.39,
       "sector": "Healthcare"
     },
     {
+      "company_name": "Indian Bank",
+      "allocation_percent": 3.22,
+      "sector": "Financial"
+    },
+    {
       "company_name": "Balkrishna Industries Ltd",
-      "allocation_percent": 2.95,
+      "allocation_percent": 3.16,
       "sector": "Consumer Discretionary"
     },
     {
+      "company_name": "Coforge Ltd",
+      "allocation_percent": 2.99,
+      "sector": "Technology"
+    },
+    {
+      "company_name": "Ipca Laboratories Ltd",
+      "allocation_percent": 2.9,
+      "sector": "Healthcare"
+    },
+    {
       "company_name": "Marico Ltd",
-      "allocation_percent": 2.54,
+      "allocation_percent": 2.66,
       "sector": "Consumer Staples"
     }
   ],
   "sector_allocation": [
     {
       "sector": "Financial",
-      "allocation_percent": 14.06
-    },
-    {
-      "sector": "Unspecified",
-      "allocation_percent": 7.02
+      "allocation_percent": 14.77
     },
     {
       "sector": "Healthcare",
-      "allocation_percent": 6.53
+      "allocation_percent": 6.29
     },
     {
-      "sector": "Technology",
-      "allocation_percent": 3.17
+      "sector": "Unspecified",
+      "allocation_percent": 6.04
     },
     {
       "sector": "Consumer Discretionary",
-      "allocation_percent": 2.95
+      "allocation_percent": 3.16
+    },
+    {
+      "sector": "Technology",
+      "allocation_percent": 2.99
     },
     {
       "sector": "Consumer Staples",
-      "allocation_percent": 2.54
+      "allocation_percent": 2.66
     }
   ],
   "returns": {
-    "returns_1y": 5.83,
-    "returns_3y": 14.39,
-    "returns_5y": 18.86,
+    "returns_1y": 5.56,
+    "returns_3y": 14.46,
+    "returns_5y": 18.83,
     "returns_10y": null,
     "returns_since_launch": 19.3
   },
@@ -150,7 +150,7 @@
   "_metadata": {
     "scheme_id": "hdfc-midcap",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "scrape_timestamp": "2026-12-09T11:55:40.884059Z",
+    "scrape_timestamp": "2026-12-10T14:48:49.520850Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
