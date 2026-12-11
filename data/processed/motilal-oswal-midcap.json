@@ -11,8 +11,8 @@
   "isin": "INF247L01445",
   "scheme_code": "127042",
   "description": "The scheme seeks to achieve long term capital appreciation by investing in a maximum of 30 quality mid cap companies having long-term competitive advantages and potential for growth.",
-  "nav": 124.1008,
-  "nav_date": "09-Dec-2026",
+  "nav": 123.0873,
+  "nav_date": "10-Dec-2026",
   "aum": 44187.49,
   "expense_ratio": "0.89",
   "exit_load": "Exit load of 1%, if redeemed within 365 days.\r\n",
@@ -29,81 +29,81 @@
   "holdings_top10": [
     {
       "company_name": "One 97 Communications Ltd",
-      "allocation_percent": 8.54,
+      "allocation_percent": 8.62,
       "sector": "Industrials"
     },
     {
-      "company_name": "Zomato Ltd",
-      "allocation_percent": 7.32,
-      "sector": "Technology"
-    },
-    {
       "company_name": "Kalyan Jewellers India Ltd",
-      "allocation_percent": 7.29,
+      "allocation_percent": 8.47,
       "sector": "Consumer Discretionary"
     },
     {
-      "company_name": "Coforge Ltd",
-      "allocation_percent": 6.44,
+      "company_name": "Zomato Ltd",
+      "allocation_percent": 7.29,
       "sector": "Technology"
     },
     {
-      "company_name": "Persistent Systems Ltd",
-      "allocation_percent": 5.15,
+      "company_name": "Coforge Ltd",
+      "allocation_percent": 5.7,
       "sector": "Technology"
     },
     {
       "company_name": "Aditya Birla Capital Ltd",
-      "allocation_percent": 4.57,
+      "allocation_percent": 4.74,
       "sector": "Financial"
     },
     {
       "company_name": "Repo",
-      "allocation_percent": 4.39,
+      "allocation_percent": 4.52,
       "sector": "Unspecified"
     },
     {
-      "company_name": "Sterlite Technologies Ltd",
-      "allocation_percent": 4.04,
+      "company_name": "Multi Commodity Exchange Of India Ltd",
+      "allocation_percent": 4.23,
+      "sector": "Financial"
+    },
+    {
+      "company_name": "Persistent Systems Ltd",
+      "allocation_percent": 4.2,
       "sector": "Technology"
     },
     {
       "company_name": "Billionbrains Garage Ventures Ltd.",
-      "allocation_percent": 3.9,
+      "allocation_percent": 4.15,
       "sector": "Financial"
     },
     {
-      "company_name": "Multi Commodity Exchange Of India Ltd",
-      "allocation_percent": 3.67,
-      "sector": "Financial"
+      "company_name": "Kei Industries Ltd",
+      "allocation_percent": 3.33,
+      "sector": "Industrials"
     }
   ],
   "sector_allocation": [
     {
       "sector": "Technology",
-      "allocation_percent": 22.95
+      "allocation_percent": 17.19
     },
     {
       "sector": "Financial",
-      "allocation_percent": 12.14
+      "allocation_percent": 13.12
     },
     {
       "sector": "Industrials",
-      "allocation_percent": 8.54
+      "allocation_percent": 11.95
     },
     {
       "sector": "Consumer Discretionary",
-      "allocation_percent": 7.29
+      "allocation_percent": 8.47
     },
     {
       "sector": "Unspecified",
-      "allocation_percent": 4.39
+      "allocation_percent": 4.52
     }
   ],
   "returns": {
-    "returns_1y": 7.55,
-    "returns_3y": 16.48,
-    "returns_5y": 20.07,
+    "returns_1y": 9.6,
+    "returns_3y": 16.14,
+    "returns_5y": 19.75,
     "returns_10y": null,
     "returns_since_launch": 20.22
   },
@@ -176,7 +176,7 @@
   "_metadata": {
     "scheme_id": "motilal-oswal-midcap",
     "source_url": "https://groww.in/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth",
-    "scrape_timestamp": "2026-12-10T14:48:54.831815Z",
+    "scrape_timestamp": "2026-12-11T15:40:22.498538Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
