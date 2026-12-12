@@ -11,8 +11,8 @@
   "isin": "INF769K01FA9",
   "scheme_code": "147445",
   "description": "The scheme seeks to provide long-term capital appreciation from a portfolio investing predominantly in Indian equity and equity related securities of midcap companies. From time to time, the fund manager may also participate in other Indian equities and equity related securities for optimal portfolio construction.",
-  "nav": 43.772,
-  "nav_date": "10-Dec-2026",
+  "nav": 43.863,
+  "nav_date": "11-Dec-2026",
   "aum": 20692.08,
   "expense_ratio": "0.95",
   "exit_load": "Exit Load for units in excess of 15% of the investment,1% will be charged for redemption within 1 years.",
@@ -29,85 +29,89 @@
   "holdings_top10": [
     {
       "company_name": "Laurus Labs Ltd",
-      "allocation_percent": 5.10181451,
+      "allocation_percent": 4.04376431,
       "sector": "Healthcare"
-    },
-    {
-      "company_name": "Steel Authority Of India Ltd",
-      "allocation_percent": 3.45385974,
-      "sector": "Materials"
     },
     {
       "company_name": "Lupin Ltd",
-      "allocation_percent": 3.4328851,
+      "allocation_percent": 3.28304287,
       "sector": "Healthcare"
     },
     {
+      "company_name": "Delhivery Ltd",
+      "allocation_percent": 3.22257819,
+      "sector": "Industrials"
+    },
+    {
       "company_name": "The Federal Bank Ltd",
-      "allocation_percent": 3.29809371,
+      "allocation_percent": 3.17318103,
       "sector": "Financial"
     },
     {
+      "company_name": "Steel Authority Of India Ltd",
+      "allocation_percent": 3.17125711,
+      "sector": "Materials"
+    },
+    {
       "company_name": "Persistent Systems Ltd",
-      "allocation_percent": 3.16855767,
+      "allocation_percent": 3.07452493,
       "sector": "Technology"
     },
     {
       "company_name": "Hero Motocorp Ltd",
-      "allocation_percent": 2.95549021,
+      "allocation_percent": 2.9870219,
       "sector": "Consumer Discretionary"
     },
     {
-      "company_name": "Delhivery Ltd",
-      "allocation_percent": 2.93753803,
-      "sector": "Industrials"
-    },
-    {
-      "company_name": "Tata Communications Ltd",
-      "allocation_percent": 2.72919091,
+      "company_name": "Dixon Technologies (India) Ltd",
+      "allocation_percent": 2.85531837,
       "sector": "Technology"
     },
     {
       "company_name": "Axis Bank Ltd",
-      "allocation_percent": 2.6395337,
+      "allocation_percent": 2.68133442,
       "sector": "Financial"
     },
     {
-      "company_name": "Dixon Technologies (India) Ltd",
-      "allocation_percent": 2.53952339,
-      "sector": "Consumer Discretionary"
+      "company_name": "Prestige Estates Projects Ltd",
+      "allocation_percent": 2.67647943,
+      "sector": "Real Estate"
     }
   ],
   "sector_allocation": [
     {
       "sector": "Healthcare",
-      "allocation_percent": 8.5347
-    },
-    {
-      "sector": "Financial",
-      "allocation_percent": 5.9376
+      "allocation_percent": 7.3268
     },
     {
       "sector": "Technology",
-      "allocation_percent": 5.8977
+      "allocation_percent": 5.9298
     },
     {
-      "sector": "Consumer Discretionary",
-      "allocation_percent": 5.495
-    },
-    {
-      "sector": "Materials",
-      "allocation_percent": 3.4539
+      "sector": "Financial",
+      "allocation_percent": 5.8545
     },
     {
       "sector": "Industrials",
-      "allocation_percent": 2.9375
+      "allocation_percent": 3.2226
+    },
+    {
+      "sector": "Materials",
+      "allocation_percent": 3.1713
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "allocation_percent": 2.987
+    },
+    {
+      "sector": "Real Estate",
+      "allocation_percent": 2.6765
     }
   ],
   "returns": {
-    "returns_1y": 7.6,
-    "returns_3y": 13.56,
-    "returns_5y": 14.83,
+    "returns_1y": 7.21,
+    "returns_3y": 13.52,
+    "returns_5y": 14.87,
     "returns_10y": null,
     "returns_since_launch": 39.05
   },
@@ -144,7 +148,7 @@
   "_metadata": {
     "scheme_id": "mirae-asset-midcap",
     "source_url": "https://groww.in/mutual-funds/mirae-asset-midcap-fund-direct-growth",
-    "scrape_timestamp": "2026-12-11T15:40:25.442775Z",
+    "scrape_timestamp": "2026-12-12T15:02:59.843257Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
