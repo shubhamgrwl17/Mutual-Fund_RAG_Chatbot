@@ -97,9 +97,9 @@
     }
   ],
   "returns": {
-    "returns_1y": 8.11,
-    "returns_3y": 13.63,
-    "returns_5y": 17.77,
+    "returns_1y": 8.31,
+    "returns_3y": 13.61,
+    "returns_5y": 17.83,
     "returns_10y": null,
     "returns_since_launch": 15.84
   },
@@ -158,7 +158,7 @@
   "_metadata": {
     "scheme_id": "nippon-india-growth",
     "source_url": "https://groww.in/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth",
-    "scrape_timestamp": "2026-12-15T19:48:54.065757Z",
+    "scrape_timestamp": "2026-12-16T11:55:50.946558Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
