@@ -11,8 +11,8 @@
   "isin": "INF247L01445",
   "scheme_code": "127042",
   "description": "The scheme seeks to achieve long term capital appreciation by investing in a maximum of 30 quality mid cap companies having long-term competitive advantages and potential for growth.",
-  "nav": 121.5988,
-  "nav_date": "16-Dec-2026",
+  "nav": 122.0441,
+  "nav_date": "17-Dec-2026",
   "aum": 44187.49,
   "expense_ratio": "0.89",
   "exit_load": "Exit load of 1%, if redeemed within 365 days.\r\n",
@@ -101,9 +101,9 @@
     }
   ],
   "returns": {
-    "returns_1y": 5.82,
-    "returns_3y": 14.72,
-    "returns_5y": 19.59,
+    "returns_1y": 6.99,
+    "returns_3y": 14.85,
+    "returns_5y": 20.12,
     "returns_10y": null,
     "returns_since_launch": 20.22
   },
@@ -176,7 +176,7 @@
   "_metadata": {
     "scheme_id": "motilal-oswal-midcap",
     "source_url": "https://groww.in/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth",
-    "scrape_timestamp": "2026-12-17T06:28:56.059860Z",
+    "scrape_timestamp": "2026-12-18T05:50:57.513401Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
