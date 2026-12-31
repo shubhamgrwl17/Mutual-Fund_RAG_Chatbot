@@ -11,8 +11,8 @@
   "isin": "INF179K01XQ0",
   "scheme_code": "118989",
   "description": "The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.",
-  "nav": 230.958,
-  "nav_date": "29-Dec-2026",
+  "nav": 230.107,
+  "nav_date": "30-Dec-2026",
   "aum": 109847.79,
   "expense_ratio": "0.73",
   "exit_load": "Exit load of 1% if redeemed within 1 year.",
@@ -105,9 +105,9 @@
     }
   ],
   "returns": {
-    "returns_1y": 3.84,
-    "returns_3y": 12.66,
-    "returns_5y": 18.87,
+    "returns_1y": 3.47,
+    "returns_3y": 12.51,
+    "returns_5y": 18.84,
     "returns_10y": null,
     "returns_since_launch": 19.3
   },
@@ -150,7 +150,7 @@
   "_metadata": {
     "scheme_id": "hdfc-midcap",
     "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
-    "scrape_timestamp": "2026-12-30T07:06:13.866541Z",
+    "scrape_timestamp": "2026-12-31T07:10:38.332678Z",
     "data_source": "__NEXT_DATA__",
     "extractor_version": "1.0.0"
   }
